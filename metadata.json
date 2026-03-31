@@ -1,0 +1,5 @@
+{
+  "name": "Calculadora IVA Chile",
+  "description": "Herramienta profesional para contadores en Chile que permite calcular el Neto, IVA (19%) y Total de forma rápida y precisa.",
+  "requestFramePermissions": []
+}
